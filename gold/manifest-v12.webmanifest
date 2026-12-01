@@ -1,0 +1,18 @@
+{
+  "name": "Finance Gold · Sapphire v12",
+  "short_name": "Finance Gold",
+  "id": "./",
+  "start_url": "./release-12.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fff4f7",
+  "theme_color": "#fff4f7",
+  "icons": [
+    {
+      "src": "./sapphire-icon-v12.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
