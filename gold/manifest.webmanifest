@@ -1,12 +1,12 @@
 {
-  "name": "Finance Gold – Night Shift & Coach",
+  "name": "Finance Gold – Rose & Steel",
   "short_name": "Finance Gold",
   "id": "./",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#101014",
-  "theme_color": "#101014",
+  "background_color": "#fff1f2",
+  "theme_color": "#fff1f2",
   "icons": [
     {
       "src": "../icons/icon-192.png",
