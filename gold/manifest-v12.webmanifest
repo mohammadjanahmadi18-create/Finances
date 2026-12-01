@@ -1,8 +1,8 @@
 {
-  "name": "Finance Gold · Sapphire v12",
+  "name": "Finance Gold · Sapphire v13",
   "short_name": "Finance Gold",
   "id": "./",
-  "start_url": "./release-12.html",
+  "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "background_color": "#fff4f7",
