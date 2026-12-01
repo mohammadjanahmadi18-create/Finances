@@ -1,12 +1,12 @@
 {
-  "name": "Finance Gold – Rose & Steel",
+  "name": "Finance Gold – Pearl Sapphire",
   "short_name": "Finance Gold",
   "id": "./",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#fff1f2",
-  "theme_color": "#fff1f2",
+  "background_color": "#fff4f7",
+  "theme_color": "#fff4f7",
   "icons": [
     {
       "src": "../icons/icon-192.png",
